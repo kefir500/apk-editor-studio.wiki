@@ -41,7 +41,7 @@ Sometimes you will meet the `&` character in unexpected places. This character d
 - `&File` — binds the <kbd>F</kbd> key to open the File menu.
 - `E&xit` — binds the <kbd>X</kbd> key to exit the application.
 - `O&pen Contents` — binds the <kbd>P</kbd> key to open the APK contents.
-- `Install &External APK` — binds the <kbd>E</kbd> key to install the external APK.
+- `Install &External APK` — binds the <kbd>E</kbd> key to install an external APK.
 
 #### Important:
 
