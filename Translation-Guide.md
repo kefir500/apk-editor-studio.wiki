@@ -1,3 +1,5 @@
+APK Editor Studio project is translated on [Transifex](https://www.transifex.com/qwertycube/apk-editor-studio/).
+
 ## Context
 
 Some strings are ambiguous without a context (nouns or verbs, singulars or plurals, etc.). The **Developer Notes** section will guide you in this situation. These notes are located between the source string and the translation entry field ([screenshot](https://i.imgur.com/NhfhDp2.png)) and will help you to understand the context properly.
