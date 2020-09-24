@@ -48,3 +48,17 @@ Sometimes you will meet the `&` character in unexpected places. This character d
 #### Important:
 
 Defining a shortcut key is up to you (you can even simply omit it), though there are some software standards for all languages.
+
+## Punctuation at the end
+
+You will notice different punctuation marks at the end of the translatable strings:
+
+- Some strings end with a period (`.`)
+- Some strings end with an ellipsis (`...`)
+- Some string have no ending punctuation mark at all, etc.
+
+This is not an overlooked typo and is done intentionally. For example, many UI guidelines describe that the actions labeled with an ellipsis at the end indicate that the further user input is needed.
+
+#### Important:
+
+Generally you should **try to keep these punctuation marks as is**, unless your language implies a totally different meaning for these characters.
