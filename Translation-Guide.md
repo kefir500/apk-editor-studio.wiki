@@ -32,7 +32,9 @@ Sometimes you will meet the `%1` (`%2`, `%3`…) constructions in the source str
 
 - Do **not** type placeholders backwards (`1%` is wrong).
 - Do **not** add spaces to placeholders (`% 1` is wrong).
-- The only **valid** format for placeholders is `%1`, `%2`, `%3` and so on.
+- The **valid** format for placeholders is `%1`, `%2`, `%3` and so on.
+
+The only exception is the right-to-left languages, such as Arabic, Hebrew, Persian, etc.
 
 ## Shortcuts
 
