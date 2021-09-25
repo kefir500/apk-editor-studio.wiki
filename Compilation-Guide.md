@@ -1,41 +1,37 @@
 ## Requirements
 
-- Qt 5
-- C++11 compiler
+- **CMake 3.20.0** (or later)
+- **C++11** (or later) compiler
+- **Qt 5.14** (or later)
+
+On Linux, you will also need the `libsecret-1` development package installed.
 
 ## Setting Up
 
-**APK Editor Studio** depends on multiple third-party binary tools which are not included in this repository.
-In order to successfully utilize this software, the following tools should be present on your system:
+During the run-time, APK Editor Studio uses these third-party tools which are not included in this repository:
 
 - `apktool` to (un)pack APK
 - `apksigner` to sign APK
 - `zipalign` to optimize APK
 - `adb` to install APK and manage Android devices
 
-You can either get them manually (e.g., using `apt-get` in Debian)
-or **run the `scripts/download.py`** Python 3 script which will automatically download the needed tools.
-
-Also, on **Linux** you may want an optional support for `libsecret` password storage backend.
-In order to enable it, you will need to install the corresponding library:
-- `libsecret-1-dev` (Debian-based distributions)
-- `libsecret-devel` (RPM-based distributions)
+Running the `scripts/download.py` script will automatically download the needed tools.
 
 ## Building
 
-- `qmake`
-- `make`
+- Run `cmake -B your/build/path -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH="path/to/qt"`
+- Run `cmake --build your/build/path --config Release`
 
-Note that the build tools may vary on different platforms (e.g., `make`/`nmake`/`jom`).
-You can also use Qt Creator IDE to compile APK Editor Studio
-without manually specifying the paths and running the build tools.
+You can also simply use the Qt Creator IDE to build APK Editor Studio.
 
-Optionally, run `make install` to install APK Editor Studio to `/usr`.  
-Pass the `PREFIX` variable to `qmake` in order to define a different installation directory.
+### Windows notes
+
+To automatically deploy the OpenSSL DLL files on Windows,
+pass the `-DOPENSSL_ROOT_DIR="path/to/openssl"` argument along with the first command.
+It should point to the OpenSSL installation directory.
 
 ## Packaging
 
-If you want to create installation/executable APK Editor Studio packages,
+If you want to create the APK Editor Studio installation/executable packages,
 the corresponding scripts are located at `scripts/**/packages` (where `**` is a platform name).
-Every platform directory contains an `environment` script file which sets the paths to the
-required tools. Feel free to edit these variables to correspond the paths on your system.
+Refer to the underlying `README.md` file for more information on the specific platform.
